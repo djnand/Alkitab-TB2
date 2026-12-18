@@ -25,3 +25,6 @@ Seluruh hak cipta atas teks terjemahan dimiliki sepenuhnya oleh Lembaga Alkitab 
 
 ## Kontribusi & Pelaporan Masalah
 Jika Anda menemukan kesalahan ketik (*typo*), ketidaksesuaian ayat, atau kendala saat mengimpor file, silakan laporkan melalui menu **Issues** pada repositori ini.
+
+- **Channel Telegram (Info & Pembaruan):** [t.me/alkitabtb2](https://t.me/alkitabtb2)
+- **Grup Diskusi Telegram (Kontribusi & Laporan):** [Bergabung ke Grup](https://t.me/+vMXR0XEtJQM3YTM1)
