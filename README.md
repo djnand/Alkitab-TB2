@@ -1,8 +1,9 @@
 # Alkitab Terjemahan Baru Edisi Kedua (TB2)
 Repositori ini berisi data teks Alkitab Terjemahan Baru Edisi Kedua (TB2) yang diformat untuk digunakan pada aplikasi pembaca Alkitab (seperti Alkitab Yuku / SABDA).
 
-## Ketersediaan Kitab (v1.0.0)
+## Ketersediaan Kitab (v2.0.0)
 Pada rilis perdana ini, kitab yang sudah tersedia meliputi:
+- **Zakharia**
 - **Maleakhi**
 
 Kitab-kitab lainnya dari Perjanjian Lama dan Perjanjian Baru akan ditambahkan secara bertahap pada pembaruan berikutnya.
