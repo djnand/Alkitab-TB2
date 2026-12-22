@@ -1,7 +1,7 @@
 # Alkitab Terjemahan Baru Edisi Kedua (TB2)
 Repositori ini berisi data teks Alkitab Terjemahan Baru Edisi Kedua (TB2) yang diformat untuk digunakan pada aplikasi pembaca Alkitab (seperti Alkitab Yuku / SABDA).
 
-## Ketersediaan Kitab (v4.0.0)
+## Ketersediaan Kitab (v5.0.0)
 Pada rilis terbaru, kitab yang sudah tersedia meliputi:
 - **Nahum**
 - **Habakuk**
