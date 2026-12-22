@@ -3,6 +3,7 @@ Repositori ini berisi data teks Alkitab Terjemahan Baru Edisi Kedua (TB2) yang d
 
 ## Ketersediaan Kitab (v4.0.0)
 Pada rilis terbaru, kitab yang sudah tersedia meliputi:
+- **Nahum**
 - **Habakuk**
 - **Zefanya**
 - **Hagai**
